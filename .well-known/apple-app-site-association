@@ -1,0 +1,14 @@
+{
+  "applinks": {
+    "apps": [],
+    "details": [
+      {
+        "appIDs": ["R9JU4T9KJY.com.kaganmertyilmaz.islamapp"],
+        "components": [
+          { "/": "/s/*" },
+          { "/": "/c/*" }
+        ]
+      }
+    ]
+  }
+}

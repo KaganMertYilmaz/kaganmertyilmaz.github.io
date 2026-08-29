@@ -1,0 +1,12 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.kaganmertyilmaz.islamapp",
+      "sha256_cert_fingerprints": [
+        "09:67:26:4E:8F:19:C7:D6:68:3F:75:B6:0F:E2:D7:2C:F2:A8:00:09:F7:96:BB:71:EA:03:4D:3F:39:6A:3E:7C"
+      ]
+    }
+  }
+]
