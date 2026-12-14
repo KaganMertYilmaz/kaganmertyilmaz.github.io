@@ -3,7 +3,10 @@
     "apps": [],
     "details": [
       {
-        "appIDs": ["R9JU4T9KJY.com.kaganmertyilmaz.islamapp"],
+        "appIDs": [
+          "N2WSWL36QY.com.kaganmertyilmaz.islamapp",
+          "R9JU4T9KJY.com.kaganmertyilmaz.islamapp"
+        ],
         "components": [
           { "/": "/s/*" },
           { "/": "/c/*" }
