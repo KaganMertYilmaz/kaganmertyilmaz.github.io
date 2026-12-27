@@ -5,7 +5,9 @@
       "namespace": "android_app",
       "package_name": "com.kaganmertyilmaz.islamapp",
       "sha256_cert_fingerprints": [
-        "09:67:26:4E:8F:19:C7:D6:68:3F:75:B6:0F:E2:D7:2C:F2:A8:00:09:F7:96:BB:71:EA:03:4D:3F:39:6A:3E:7C"
+        "09:67:26:4E:8F:19:C7:D6:68:3F:75:B6:0F:E2:D7:2C:F2:A8:00:09:F7:96:BB:71:EA:03:4D:3F:39:6A:3E:7C",
+        "52:64:4D:D3:09:10:FF:86:A2:6D:B8:4A:E8:7B:3F:4F:1E:95:29:56:1F:38:70:92:8B:7B:6B:BA:2B:6F:6D:A1",
+        "0D:22:74:B8:DF:26:F6:8E:E7:6F:0A:F6:44:08:4E:22:2B:CC:FA:DB:FC:7F:C8:AB:91:15:B3:40:0B:6A:B7:28"
       ]
     }
   }
